@@ -1,0 +1,12 @@
+torch
+numpy
+pandas
+networkx
+osmnx
+scikit-learn
+matplotlib
+folium
+streamlit
+streamlit-folium
+ortools
+requests
